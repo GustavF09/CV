@@ -1,0 +1,50 @@
+:root {
+  --fontsize-M: 1.2rem;
+  --fontsize-L: 2rem;
+}
+
+
+
+
+
+
+
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.sidebar {
+  flex-grow: 1;
+  flex-basis: 250px;
+  border: solid black 2px;
+  color: rgb(0, 0, 0);
+  background-image: url("img/blommor_bakgrund.png");
+  display: grid;
+  place-items: center;
+}
+
+.main {
+  flex-grow: 999;
+  flex-basis: 0;
+  min-width: 50%;
+  border: solid black 2px;
+  background-color: #fff3c4;
+}
+
+.svampbob_img {
+  border-radius: 100%;
+  border: solid black 3px;
+  margin-top: 1rem;
+}
+
+.sidebar_text {
+  margin-bottom: 2rem;
+  font-size: var(--fontsize-M);
+  margin-left: 1rem;
+  margin-right: 1rem;
+  padding: 1rem;
+  max-width: 25rem;
+  background-color: #00000035;
+  border-radius: 4px;
+}
