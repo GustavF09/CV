@@ -1,6 +1,9 @@
 :root {
   --fontsize-M: 1.2rem;
-  --fontsize-L: 2rem;
+  --fontsize-L: 1.5rem;
+  --fontsize-XL: 2rem;
+  --fontsize-XXL: 3rem;
+  --text-color-dark: #000000;
 }
 
 
@@ -18,7 +21,7 @@
   flex-grow: 1;
   flex-basis: 250px;
   border: solid black 2px;
-  color: rgb(0, 0, 0);
+  color: var(--text-color-dark);
   background-image: url("img/blommor_bakgrund.png");
   display: grid;
   place-items: center;
@@ -28,8 +31,44 @@
   flex-grow: 999;
   flex-basis: 0;
   min-width: 50%;
-  border: solid black 2px;
+  border: solid #000000 2px;
   background-color: #fff3c4;
+  padding: 1rem;
+  color: var(--text-color-dark);
+}
+
+h1 {
+  font-size: var(--fontsize-XXL);
+  color: var(--text-color-dark);
+  font-family: "Slackey", sans-serif;
+}
+
+.main_text {
+  color: var(--text-color-dark);
+  font-size: var(--fontsize-M);
+  font-family: "DynaPuff", system-ui;
+  font-weight: 400;
+}
+
+.main_li {
+  color: var(--text-color-dark);
+  font-size: var(--fontsize-M);
+  font-family: "DynaPuff", system-ui;
+  font-weight: 400;
+  padding-bottom: 1rem;
+}
+
+.main_h2 {
+  font-size: var(--fontsize-XL);
+  color: var(--text-color-dark);
+  font-family: "Slackey", sans-serif;
+}
+
+.main_h3 {
+  font-size: var(--fontsize-L);
+  color: var(--text-color-dark);
+  font-family: "DynaPuff", system-ui;
+  font-weight: 500;
 }
 
 .svampbob_img {
@@ -45,6 +84,6 @@
   margin-right: 1rem;
   padding: 1rem;
   max-width: 25rem;
-  background-color: #00000035;
+  background-color: #ffffffa0;
   border-radius: 4px;
 }
