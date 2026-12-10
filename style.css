@@ -3,8 +3,21 @@
   --fontsize-L: 1.5rem;
   --fontsize-XL: 2rem;
   --fontsize-XXL: 3rem;
-  --text-color-dark: #000000;
+  --text-color: #000000;
+  --sidebar_background: url("img/blommor_bakgrund.webp");
+  --sidebar-textbox-color: #ffffffa0;
+  --main-background-color: #fff3c4;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sidebar_background: url("img/blommor_bakgrund_mork.webp");
+    --text-color: white;
+    --sidebar-textbox-color: #00000073;
+    --main-background-color:rgb(27, 27, 27);
+}
+  }
+
 
 body {
   background-color: #1e1e1e;
@@ -30,8 +43,8 @@ body {
   flex-grow: 1;
   flex-basis: 250px;
   border: solid black 2px;
-  color: var(--text-color-dark);
-  background-image: url("img/blommor_bakgrund.png");
+  color: var(--text-color);
+  background-image: var(--sidebar_background);
   display: grid;
   place-items: center;
   padding-bottom: 10rem;
@@ -42,27 +55,27 @@ body {
   flex-basis: 0;
   min-width: 50%;
   border: solid #000000 2px;
-  background-color: #fff3c4;
+  background-color: var(--main-background-color);
   padding: 1rem;
-  color: var(--text-color-dark);
+  color: var(--text-color);
   padding-bottom: 10rem;
 }
 
 h1 {
   font-size: var(--fontsize-XXL);
-  color: var(--text-color-dark);
+  color: var(--text-color);
   font-family: "Slackey", sans-serif;
 }
 
 .main_text {
-  color: var(--text-color-dark);
+  color: var(--text-color);
   font-size: var(--fontsize-M);
   font-family: "DynaPuff", system-ui;
   font-weight: 400;
 }
 
 .main_li {
-  color: var(--text-color-dark);
+  color: var(--text-color);
   font-size: var(--fontsize-M);
   font-family: "DynaPuff", system-ui;
   font-weight: 400;
@@ -71,13 +84,13 @@ h1 {
 
 .main_h2 {
   font-size: var(--fontsize-XL);
-  color: var(--text-color-dark);
+  color: var(--text-color);
   font-family: "Slackey", sans-serif;
 }
 
 .main_h3 {
   font-size: var(--fontsize-L);
-  color: var(--text-color-dark);
+  color: var(--text-color);
   font-family: "DynaPuff", system-ui;
   font-weight: 500;
 }
@@ -95,7 +108,7 @@ h1 {
   margin-right: 1rem;
   padding: 1rem;
   max-width: 25rem;
-  background-color: #ffffffa0;
+  background-color: var(--sidebar-textbox-color);
   border-radius: 4px;
 }
 
@@ -107,6 +120,9 @@ h1 {
 
 .water_fixed {
   position: fixed;
+  width: 100vw;
+  top: 85%;
+  opacity: 90%;
 }
 
 footer {
